@@ -41,8 +41,8 @@ We are rotating key roles week by week so that every member can experience diffe
 - Shields the team from external interruptions.  
 - Facilitates communication with stakeholders.
 
-### Doomsayer
-– Identifies risks and “what could go wrong?"
+### Doomsayer   
+- Identifies risks and “what could go wrong?"
 - Maintains risk awareness for the team.  
 
 ---
