@@ -1,5 +1,3 @@
-# XP Roles and Responsibilities
-
 This page describes the **Extreme Programming (XP) roles** used in our project and how responsibilities are shared.  
 We are rotating key roles week by week so that every member can experience different aspects of XP.
 
