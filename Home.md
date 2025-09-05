@@ -13,12 +13,11 @@ This project leverages those methods to deliver a usable, efficient, and accurat
 
 ---
 
-## 📌 Quick Links
+## Quick Links
 - [Project Scope](Project-Scope) – Background, aim, objectives, success criteria, deliverables, scope boundaries.  
 - [XP Roles](XP-Roles) – Rotating team roles and responsibilities under Extreme Programming.  
 - [Datasets](Datasets) – Public datasets used for training and evaluation.  
-- [Meeting Logs](Meeting-Logs) – Weekly meeting summaries, agendas, and decisions.  
-- [Development Notes](Development-Notes) – Setup, environment, CI/CD notes, and coding standards.  
+- [Deployment Guide](Deployment-Guide) – Explains how to set up and run the project.
 
 ---
 
