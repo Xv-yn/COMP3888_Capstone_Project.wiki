@@ -14,6 +14,7 @@ This project leverages those methods to deliver a usable, efficient, and accurat
 ## Quick Links
 - [Project Scope](Project-Scope) – Background, aim, objectives, success criteria, deliverables, scope boundaries.  
 - [XP Roles](XP-Roles) – Rotating team roles and responsibilities under Extreme Programming.  
+- [Technologies](Technologies) – Main frameworks and tools used in the project.
 - [Datasets](Datasets) – Public datasets used for training and evaluation.  
 - [Deployment](Deployment) – Explains how to set up and run the project.
 
