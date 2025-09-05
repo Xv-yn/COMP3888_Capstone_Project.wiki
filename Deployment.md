@@ -74,6 +74,6 @@ python tools/top_down_video_det.py ./path/to/img [--no-skeleton]
 ## Notes
 - `--no-skeleton` hides the skeleton overlay if you only want the original detection.  
 - Future updates will improve ease of use (e.g. one-line run command)
-- See [Datasets](Datasets.md) for sample data to test.  
+- See [Datasets](Datasets) for sample data to test.  
 
 
