@@ -1,10 +1,5 @@
 # Project Scope
 
-## Project Name
-**AI Models for Livestock Pose Estimation**
-
----
-
 ## Background
 Traditional livestock monitoring is done by human observation, which is time-consuming and error-prone.  
 With advances in deep learning and computer vision, we can now automatically detect livestock keypoints and map them to behaviours such as lying, standing, walking, and feeding.  
