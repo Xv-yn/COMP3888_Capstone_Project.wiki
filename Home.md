@@ -1,5 +1,3 @@
-# AI Models for Livestock Pose Estimation
-
 Welcome to the project wiki for **AI Models for Livestock Pose Estimation**.  
 This project applies deep learning and computer vision to automatically detect livestock (cattle) poses and classify behaviours such as standing, lying, walking, and feeding.  
 The outcome will be a working system that supports livestock health monitoring and precision farming.
