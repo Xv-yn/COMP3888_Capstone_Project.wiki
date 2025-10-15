@@ -1,4 +1,4 @@
-This page explains how to set up and run the **AI Models for Livestock Pose Estimation** project.  
+This page explains how to set up and run the **AI Models for Livestock Pose Estimation** project
 
 ---
 
