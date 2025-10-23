@@ -23,9 +23,9 @@ This project leverages those methods to deliver a usable, efficient, and accurat
 ## Model Documentation
 
 Each stage of the pipeline has its own dedicated page:
-- [YOLOv8: Training & Inference](YOLOv8-Training-and-Inference)  
-- [HRNet: Keypoint Estimation (AP-10K)](HRNet-Keypoint-Estimation-AP-10K)  
-- [ST-GCN: Action Recognition](ST-GCN-Action-Recognition)
+- [YOLOv8: Training & Inference](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/YOLOv8:-Training-&-Inference)
+- [HRNet: Keypoint Estimation (AP-10K)](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/HRNet-%E2%80%90-Keypoint-Estimation-(AP%E2%80%9010K))  
+- [ST-GCN: Action Recognition](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/ST%E2%80%90GCN:-Action-Recognition)
 
 ---
 
