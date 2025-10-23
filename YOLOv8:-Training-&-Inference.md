@@ -1,6 +1,7 @@
-# YOLOv8: Training & Inference
 
 This page documents how to **train and run inference** with Ultralytics YOLOv8 for cattle detection — the first stage of our livestock pose estimation pipeline.
+
+**Repository Folder:** [COMP3888_Capstone_Project/cow-detectection/cow_detectection/modeling/yolov8](https://github.com/Xv-yn/COMP3888_Capstone_Project/tree/main/cow-detectection/cow_detectection/modeling/yolov8)
 
 ---
 
