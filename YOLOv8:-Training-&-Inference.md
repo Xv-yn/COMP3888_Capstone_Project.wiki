@@ -119,7 +119,7 @@ output = run_inference(model, "/path/to/image.jpg")
 
 ## YOLOv8 Model Architecture
 
-![YOLOv8 Architecture](./cow-detectection/cow_detectection/modeling/yolov8/Overall.png)
+![YOLOv8 Architecture](COMP3888_Capstone_Project/cow-detectection/cow_detectection/modeling/yolov8/Overall.png)
 
 | Module | Description |
 |--------|--------------|
