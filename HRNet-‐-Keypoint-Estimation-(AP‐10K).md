@@ -1,6 +1,8 @@
 This page describes how to **run HRNet-W32 inference** for pose estimation on animal datasets (specifically AP-10K).  
 HRNet is used as the **keypoint estimation module** after object detection (YOLOv8) and before action recognition (ST-GCN).
 
+**Repository Folder:** [COMP3888_Capstone_Project/cow-detectection/cow_detectection/modeling/hrnet](https://github.com/Xv-yn/COMP3888_Capstone_Project/tree/main/cow-detectection/cow_detectection/modeling/hrnet)
+
 ## Overview
 
 This repository provides a single-stage inference script for pose estimation using a pretrained HRNet-W32 model on the **AP-10K** dataset.
