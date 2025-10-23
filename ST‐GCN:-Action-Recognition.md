@@ -1,6 +1,6 @@
 This page explains how to **train and run inference** with the Spatial-Temporal Graph Convolutional Network (ST-GCN) for cow behavior classification.
 
-**Repository Folder:**: [COMP3888_Capstone_Project/cow-detectection/cow_detectection/modeling/stgcn](https://github.com/Xv-yn/COMP3888_Capstone_Project/tree/main/cow-detectection/cow_detectection/modeling/stgcn)
+**Repository Folder:** [COMP3888_Capstone_Project/cow-detectection/cow_detectection/modeling/stgcn](https://github.com/Xv-yn/COMP3888_Capstone_Project/tree/main/cow-detectection/cow_detectection/modeling/stgcn)
 
 ## Overview
 
