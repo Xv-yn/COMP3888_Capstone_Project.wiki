@@ -17,6 +17,7 @@ This project leverages those methods to deliver a usable, efficient, and accurat
 - [Datasets](Datasets) – Public datasets used for model training, validation, and evaluation.  
 - [Deployment](Deployment) – Instructions on setting up and running the project locally or in a virtual environment.  
 - [Further Documentation](Further-Documentation) – Detailed usage guides for each model component.  
+- [FAQs] (FAQs)
 
 ---
 
