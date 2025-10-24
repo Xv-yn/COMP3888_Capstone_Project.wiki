@@ -82,10 +82,12 @@ The project runs on both CPU and GPU.
 ---
 
 ### 7. Where can I find documentation and benchmarks?
+- Documentation:
+- [YOLOv8: Training & Inference](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/YOLOv8:-Training-&-Inference)
+- [HRNet: Keypoint Estimation (AP-10K)](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/HRNet-%E2%80%90-Keypoint-Estimation-(AP%E2%80%9010K))  
+- [ST-GCN: Action Recognition](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/ST%E2%80%90GCN:-Action-Recognition)
+- [User Guide](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki)  
 
-- [User Guide](../wiki/User-)  
-- [System Architecture](../wiki/System-Architecture)  
-- [Performance Benchmarks](../wiki/Benchmarks)
 
 ---
 
