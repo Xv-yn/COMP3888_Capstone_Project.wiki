@@ -35,8 +35,7 @@ Datasets provide the annotated images required for training, validating, and tes
 - **Annotation Tools:** CVAT, LabelMe – for checking/adding keypoints.  
 - **Preprocessing:** Resize, normalize, and augment images (flip, rotate, etc.).  
 - **Splits:** Training / Validation / Test (to ensure unseen test performance).  
-- **Action Labeling Definition:**
-### Behaviour Labelling Reference Table
+### Action Recognition Labeling Definition and Example:
  | **Behaviour** | **Definition / Pose Characteristics** | **Example (Annotated Frame)** |
 |----------------|----------------------------------------|--------------------------------|
 | **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | Bounding box drawn around upright cow; skeleton overlay shows vertical leg alignment and straight spine posture. |
