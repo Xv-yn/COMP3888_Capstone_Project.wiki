@@ -4,18 +4,7 @@
 
 ### 1. How do I set up the environment?
 
-Run the following commands in your terminal:
-
-```bash
-conda create -n cow-detection python=3.10 -y
-conda activate cow-detection
-make requirements
-```
-
-This installs all dependencies from requirements.txt.
-If make is not available, run manually:
-```bash
-pip install -r requirements.txt
+See : [Setting Tutorial](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/Deployment)
 ```
 ### 2. How do I run the demo?
 
@@ -36,7 +25,7 @@ Options:
 --option 3: YOLO + HRNet + ST-GCN (behaviour classification)
 ```
 
-Output images with bounding boxes and skeletons will be saved in the ```/outputs/``` folder.
+Output images with bounding boxes and skeletons will be saved in the ```/results/``` folder.
 
 ### 3. How can I disable the skeleton overlay?
 
