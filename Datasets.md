@@ -35,6 +35,13 @@ Datasets provide the annotated images required for training, validating, and tes
 - **Annotation Tools:** CVAT, LabelMe – for checking/adding keypoints.  
 - **Preprocessing:** Resize, normalize, and augment images (flip, rotate, etc.).  
 - **Splits:** Training / Validation / Test (to ensure unseen test performance).  
+- **Action Labeling Definition:**
+ | **Behaviour** | **Definition / Pose Characteristics** | **Example (Annotated Frame)** |
+|----------------|----------------------------------------|--------------------------------|
+| **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | Bounding box drawn around upright cow; skeleton overlay shows vertical leg alignment and straight spine posture. |
+| **Lying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | Cow body flat on ground; skeleton overlay shows spine parallel to ground and front legs folded under torso. |
+| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | Skeleton overlay shows alternating leg positions, one hoof lifted, and slight body lean forward. |
+| **Feeding** | Head bent downward toward feed trough or ground, neck angle >30° below spine line. | Bounding box covers cow with head lowered near trough; skeleton overlay highlights downward head keypoints and curved neck. |
 
 ---
 
@@ -45,3 +52,5 @@ For each dataset, we will document:
 - Keypoint coverage and consistency  
 - Train/validation/test split ratios  
 - Challenges (e.g., occlusion, multiple animals per image, side vs. top view differences)  
+
+***
