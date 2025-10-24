@@ -5,7 +5,7 @@
 ### 1. How do I set up the environment?
 
 See : [Setting Tutorial](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki/Deployment)
-```
+
 ### 2. How do I run the demo?
 
 To execute the full detection → pose → behaviour recognition pipeline on an image:
