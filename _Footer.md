@@ -10,43 +10,51 @@ Run the following commands in your terminal:
 conda create -n cow-detection python=3.10 -y
 conda activate cow-detection
 make requirements
+```
 
 This installs all dependencies from requirements.txt.
 If make is not available, run manually:
 ```bash
 pip install -r requirements.txt
+```
 ### 2. How do I run the demo?
 
 To execute the full detection → pose → behaviour recognition pipeline on an image:
 
 ```bash
 python predict_pipeline.py --option 3 --path examples/cow1.jpg --device cpu
+```
 
 Options:
-
+```
 --option 1: YOLO only (object detection)
-
+```
+```
 --option 2: YOLO + HRNet (pose estimation)
-
+```
+```
 --option 3: YOLO + HRNet + ST-GCN (behaviour classification)
+```
 
-Output images with bounding boxes and skeletons will be saved in the /outputs/ folder.
+Output images with bounding boxes and skeletons will be saved in the ```/outputs/``` folder.
 
-###3. How can I disable the skeleton overlay?
+### 3. How can I disable the skeleton overlay?
 
-Add the --no-skeleton flag when running the command:
-
+Add the ```--no-skeleton``` flag when running the command:
+```
 python predict_pipeline.py --option 3 --path examples/cow1.jpg --no-skeleton
-
+```
 
 This will show only the raw detection results without pose overlays.
 
 ### 4. What image formats are supported?
+```
 - .jpg 
 - .jpeg
 - .webp
 - .bmp
-- .png"
+- .png
+```
 ### 5. What hardware do I need?
 
 The project runs on both CPU and GPU.
