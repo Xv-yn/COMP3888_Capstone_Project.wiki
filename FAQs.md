@@ -8,9 +8,10 @@ See : [Setting Tutorial](https://github.com/Xv-yn/COMP3888_Capstone_Project/wiki
 
 ### 2. How do I run the demo?
 
-To execute the full detection → pose → behaviour recognition pipeline on an image:
+To execute the full detection → pose → behaviour recognition pipeline on an image (from root directory):
 
 ```bash
+cd cow-detectection/cow_detectection/modeling
 python predict_pipeline.py --option 3 --path examples/cow1.jpg --device cpu
 ```
 
