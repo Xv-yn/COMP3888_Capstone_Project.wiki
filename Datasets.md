@@ -38,10 +38,12 @@ Datasets provide the annotated images required for training, validating, and tes
 ### Action Recognition Labeling Definition and Example:
  | **Behaviour** | **Definition / Pose Characteristics** | **Example (Annotated Frame)** |
 |----------------|----------------------------------------|--------------------------------|
-| **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | Bounding box drawn around upright cow; skeleton overlay shows vertical leg alignment and straight spine posture. |
-| **Lying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | Cow body flat on ground; skeleton overlay shows spine parallel to ground and front legs folded under torso. |
-| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | Skeleton overlay shows alternating leg positions, one hoof lifted, and slight body lean forward. |
-| **Feeding** | Head bent downward toward feed trough or ground, neck angle >30° below spine line. | Bounding box covers cow with head lowered near trough; skeleton overlay highlights downward head keypoints and curved neck. |
+| **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | 
+<img width="386" height="454" alt="image" src="https://github.com/user-attachments/assets/dce95b60-6696-4731-a60b-1a3f7a2214c7" />
+ |
+| **Lying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | <img width="715" height="474" alt="image" src="https://github.com/user-attachments/assets/d9f4ceb6-054d-4f93-8130-a5da1428782f" /> |
+| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | <img width="843" height="474" alt="image" src="https://github.com/user-attachments/assets/c67b5617-882b-49bf-8c89-19cf05de4957" /> |
+| **Eating** | Head bent downward toward feed trough or ground, neck angle >30° below spine line. |<img width="440" height="245" alt="image" src="https://github.com/user-attachments/assets/70a016e8-6470-4d9a-a6e2-5da39cec98f5" /> |
 
 ---
 
