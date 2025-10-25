@@ -37,13 +37,12 @@ Datasets provide the annotated images required for training, validating, and tes
 - **Splits:** Training / Validation / Test (to ensure unseen test performance).  
 ### Action Recognition Labeling Definition and Example:
  | **Behaviour** | **Definition / Pose Characteristics** | **Example (Annotated Frame)** |
-|----------------|----------------------------------------|--------------------------------|
-| **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | 
-<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/dce95b60-6696-4731-a60b-1a3f7a2214c7" />
- |
-| **Lying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/d9f4ceb6-054d-4f93-8130-a5da1428782f" /> |
-| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/c67b5617-882b-49bf-8c89-19cf05de4957" /> |
-| **Eating** | Head bent downward toward feed trough or ground, neck angle >30° below spine line. |<img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/70a016e8-6470-4d9a-a6e2-5da39cec98f5" /> |
+|---|---|---|
+| **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | <img src="https://github.com/user-attachments/assets/dce95b60-6696-4731-a60b-1a3f7a2214c7" alt="Standing example" width="220"> |
+| **Lying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | <img src="https://github.com/user-attachments/assets/d9f4ceb6-054d-4f93-8130-a5da1428782f" alt="Lying example" width="220"> |
+| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | <img src="https://github.com/user-attachments/assets/c67b5617-882b-49bf-8c89-19cf05de4957" alt="Walking example" width="220"> |
+| **Feeding** | Head bent downward toward feed trough or ground, neck angle > 30° below spine line. | <img src="https://github.com/user-attachments/assets/70a016e8-6470-4d9a-a6e2-5da39cec98f5" alt="Feeding example" width="220"> |
+
 
 ---
 
