@@ -39,9 +39,12 @@ Datasets provide the annotated images required for training, validating, and tes
  | **Behaviour** | **Definition / Pose Characteristics** | **Example (Annotated Frame)** |
 |---|---|---|
 | **Standing** | Animal remains stationary with all four legs extended and bearing weight; spine nearly horizontal, head raised above shoulder line. | <img src="https://github.com/user-attachments/assets/dce95b60-6696-4731-a60b-1a3f7a2214c7" alt="Standing example" width="220"> |
-| **Lying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | <img src="https://github.com/user-attachments/assets/d9f4ceb6-054d-4f93-8130-a5da1428782f" alt="Lying example" width="220"> |
-| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | <img src="https://github.com/user-attachments/assets/c67b5617-882b-49bf-8c89-19cf05de4957" alt="Walking example" width="220"> |
-| **Feeding** | Head bent downward toward feed trough or ground, neck angle > 30° below spine line. | <img src="https://github.com/user-attachments/assets/70a016e8-6470-4d9a-a6e2-5da39cec98f5" alt="Feeding example" width="220"> |
+| **Laying** | Torso and legs resting on the ground; body mostly horizontal with folded or extended limbs. | <img src="https://github.com/user-attachments/assets/fe467f0f-bada-49ea-aa78-c1290fda0f83" alt="Lying example" width="220"> |
+| **Walking** | Animal in forward motion with at least one hoof lifted; body slightly tilted, indicating stride movement. | <img src="https://github.com/user-attachments/assets/5d367167-40c7-4fc0-b713-a6a4e7e6f761" alt="Walking example" width="220"> |
+| **Feeding** | Head bent downward toward feed trough or ground, neck angle > 30° below spine line. | <img src="https://github.com/user-attachments/assets/ff34ec49-6aef-4acb-ac92-be2ca912a497" alt="Feeding example" width="220"> |
+
+
+
 
 
 ---
